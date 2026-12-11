@@ -64,9 +64,9 @@ jobs:
         run: |
           quarto render
 
-      - name: Add publication headers
-        run: |
-          python3 add_pub_headers.py docs/all_publications.html
+      #- name: Add publication headers
+      #  run: |
+      #    python3 add_pub_headers.py docs/all_publications.html
 
       - name: Publish to GitHub Pages
         uses: quarto-dev/quarto-actions/publish@v2
